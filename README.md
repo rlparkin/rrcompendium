@@ -49,11 +49,15 @@ Desktop](https://rstudio.com/products/rstudio/download/).
 
 You can download the compendium as a zip from from this URL:
 [main.zip](./archive/main.zip). After unzipping: - open the `.Rproj`
-file in RStudio - run `devtools::install()` to ensure you have the
-packages this analysis depends on (also listed in the
-[DESCRIPTION](./DESCRIPTION) file). - finally, open
-`analysis/paper/paper.Rmd` and knit to produce the `paper.docx`, or run
-`rmarkdown::render("analysis/paper/paper.qmd")` in the R console
+file in RStudio
+
+- run `renv::restore()` to install exact package verisons recorded in
+  `renv.lock`. You might need to install `renv` first with
+  `install.packages("renv")`
+
+- finally, open `analysis/paper/paper.Rmd` and knit to produce the
+  `paper.docx`, or run `rmarkdown::render("analysis/paper/paper.qmd")`
+  in the R console
 
 ### Licenses
 
@@ -63,8 +67,9 @@ packages this analysis depends on (also listed in the
 
 **Code :** See the [DESCRIPTION](DESCRIPTION) file
 
-**Data :** [CC-0](http://creativecommons.org/publicdomain/zero/1.0/)
-Copyright (c) 2018 Carl Boettiger.
+**Data :**
+[CC-BY-4.0](http://creativecommons.org/publicdomain/zero/1.0/) Copyright
+(c) 2018 Carl Boettiger.
 
 ### Contributions
 
