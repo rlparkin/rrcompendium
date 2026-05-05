@@ -76,7 +76,7 @@ packages this analysis depends on (also listed in the
 
 **Code :** See the [DESCRIPTION](DESCRIPTION) file
 
-**Data :** [CC-0](http://creativecommons.org/publicdomain/zero/1.0/)
+**Data :** [CC-BY-4.0](http://creativecommons.org/publicdomain/zero/1.0/)
 Copyright (c) 2018 Carl Boettiger.
 
 ### Contributions
