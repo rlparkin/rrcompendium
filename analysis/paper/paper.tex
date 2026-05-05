@@ -65,46 +65,6 @@
 \fi
 \makeatother
 
-\usepackage{color}
-\usepackage{fancyvrb}
-\newcommand{\VerbBar}{|}
-\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
-\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
-% Add ',fontsize=\small' for more characters per line
-\usepackage{framed}
-\definecolor{shadecolor}{RGB}{241,243,245}
-\newenvironment{Shaded}{\begin{snugshade}}{\end{snugshade}}
-\newcommand{\AlertTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
-\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{#1}}
-\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.40,0.45,0.13}{#1}}
-\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
-\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{#1}}
-\newcommand{\CharTok}[1]{\textcolor[rgb]{0.13,0.47,0.30}{#1}}
-\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{#1}}
-\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{\textit{#1}}}
-\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{#1}}
-\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{\textbf{#1}}}
-\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
-\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
-\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{\textit{#1}}}
-\newcommand{\ErrorTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
-\newcommand{\ExtensionTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{#1}}
-\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
-\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.28,0.35,0.67}{#1}}
-\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.46,0.62}{#1}}
-\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{#1}}
-\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{\textbf{#1}}}
-\newcommand{\NormalTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{#1}}
-\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{#1}}
-\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{#1}}
-\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
-\newcommand{\RegionMarkerTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{#1}}
-\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{#1}}
-\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.13,0.47,0.30}{#1}}
-\newcommand{\StringTok}[1]{\textcolor[rgb]{0.13,0.47,0.30}{#1}}
-\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.07,0.07,0.07}{#1}}
-\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.13,0.47,0.30}{#1}}
-\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{\textit{#1}}}
 
 \usepackage{longtable,booktabs,array}
 \usepackage{calc} % for calculating minipage widths
@@ -257,121 +217,190 @@ noise \sep quasi-cycles \sep stochasticity \sep
 \end{frontmatter}
     
 
-Please make sure that your manuscript follows the guidelines in the
-Guide for Authors of the relevant journal. It is not necessary to
-typeset your manuscript in exactly the same way as an article, unless
-you are submitting to a camera-ready copy (CRC) journal.
+\section{Introduction: Noise the
+nuisance}\label{introduction-noise-the-nuisance}
 
-For detailed instructions regarding the elsevier article class, see
-\url{https://www.elsevier.com/authors/policies-and-guidelines/latex-instructions}
+To many, stochasticity, or more simply, noise, is just that -- something
+which obscures patterns we are trying to infer \citep{Knape2011}; and an
+ever richer batteries of statistical methods are developed largely in an
+attempt to strip away this undesirable randomness to reveal the patterns
+beneath \citep{Coulson2001}. Over the past several decades, literature
+in stochasticity has transitioned from thinking of stochasticity in such
+terms; where noise is a nuisance that obscures the deterministic
+skeleton of the underlying mechanisms, to the recognition that
+stochasticity can itself be a mechanism for driving many interesting
+phenomena (Coulson et al.~2004). Yet this transition from noise the
+nuisance to noise the creator of ecological phenomena has had, with a
+few notable exceptions, relatively little impact in broader thinking
+about stochasticity. One of the most provocative of those exceptions has
+turned the classical notion of noise the nuisance on its head:
+recognizing that noise driven phenomena can become a tool to reveal
+underlying processes: to become noise the informer. Here I argue that
+this third shift in perspective offers an opportunity to better bridge
+the divide between respective primarily theoretical and primarily
+empirical communities by seeing noise not as mathematical curiosity or
+statistical bugbear, but as a source for new opportunities for
+inference.
 
-\section{Bibliography styles}\label{bibliography-styles}
+In arguing for this shift, it essential to recognize this is a call for
+a bigger tent, not for the rejection of previous paradigms. What I will
+characterize as `noise the nuisance' reflects a predominately
+statistical approach, in which noise, almost by definition, represents
+all the processes we are not interested in that create additional
+variation which might obscure the pattern of interest. By contrast, an
+extensive literature has long explored how noise itself can create
+patterns and explain processes from population cycling to coexistence.
+These broad categories should be seen as a spectrum and not be mistaken
+for either a sharp dichotomy nor a reference to a strictly
+empirical-theoretical divide. Each paradigm expands upon rather than
+rejects the previous notion of noise: the recognition that noise can
+create novel phenomena does not mean that noise cannot also obscure the
+signal of some process of interest. Likewise, seeking to use noise as a
+novel source of information about underlying processes will be informed
+by both previous paradigms, as our discussion will illustrate.
 
-Here are two sample references: \citet{Feynman1963118}
-\citet{Dirac1953888}.
+Numerical simulations permit poking and prodding investigation
+unencumbered by either experimental design or mathematical formalism.
 
-With this template using elsevier class, natbib will be used. Three
-bibliographic style ﬁles (*.bst) are provided and their use controled by
-\texttt{cite-style} option:
+The code and data for the simulations in this paper are maintained at
+\url{https://github.com/cboettig/noise-phenomena}.
 
-\begin{itemize}
-\tightlist
-\item
-  \texttt{citestyle:\ number} (default) will use
-  \texttt{elsarticle-num.bst} - can be used for the numbered scheme
-\item
-  \texttt{citestyle:\ numbername} will use
-  \texttt{elsarticle-num-names.bst} - can be used for numbered with new
-  options of natbib.sty
-\item
-  \texttt{citestyle:\ authoryear} will use \texttt{elsarticle-harv.bst}
-  --- can be used for author year scheme
-\end{itemize}
+To emphasize the underlying trend in the changing roles in which we see
+and understand noisy processes, I will also restrict my focus to
+relatively simple models primarily from population ecology context.
+Simplicity not only makes examples (in equations and in code) more
+tractable but also allows us to focus on aspects that are germane to
+many contexts rather than unique to particular complexities (Bartlett
+1960; Levins 41 1966).
 
-This \texttt{citestyle} will insert the right \texttt{.bst} and set the
-correct \texttt{classoption} for \texttt{elsarticle} document class.
+Nevertheless, that complexity matters -- few themes have been better
+emphasized in the theoretical literature (Bjørnstad \& Grenfell 2001).
+Both the foundational literature and recent research continue to echo
+the theme of understanding the impact different real world complexities
+have in stochastic dynamics. As such, we will rely on both textbooks and
+recent reviews to provide a proper treatment of these issues, and focus
+on broader trends.
 
-Using \texttt{natbiboptions} variable in YAML header, you can set more
-options for \texttt{natbib} itself . Example
+This review is structured into three sections: Origins of noise,
+emergent phenomena, and noise-driven inference. The first section lays
+the conceptual groundwork we will need, while also highlighting a shift
+to more and more mechanistically rooted descriptions of noise. We will
+see where the common formulation of ``deterministic skeleton plus noise
+term'' comes from, how it is best justified, and when it breaks down.
+The second section introduces noise the creator, showing examples of
+ecological phenomena generated by stochasticity. These examples will be
+familiar to most specialists but illustrate a different way of thinking
+than held by most ecologists, where noise is only a nuisance to be
+filtered or averaged out. The third and final section, noise the
+informer, turns these examples back-to-front, asking what noise can tell
+us about a system: such as its underlying resilience or stability, or
+the approach of a catastrophic shift. Examples are fewer here, and have
+largely yet to benefit from the introduction of either the rigorous
+theorems or more complex models so plentiful in the previous sections.
+Yet the promise of prediction, of early warning signs before tipping
+points, have spurred broad interest in such noise-based inference. This
+review is a call to both deepen the connection to mechanism and better
+formalize this thinking, but also look more broadly into other ways in
+which noisy phenomena can help inform and predict underlying processes.
 
-\begin{Shaded}
-\begin{Highlighting}[]
-\FunctionTok{natbiboptions}\KeywordTok{:}\AttributeTok{ longnamesfirst,angle,semicolon}
-\end{Highlighting}
-\end{Shaded}
+\subsection{Demographic stochasticity}\label{demographic-stochasticity}
 
-\subsection{Using CSL}\label{using-csl}
+Demographic stochasticity refers to fluctuations in population sizes or
+densities that arise from the fundamentally discrete nature of
+individual birth and death events. Demographic stochasticity is a
+particularly instructive case for illustrating a mechanism for how noise
+arises as an aggregate description from a lower-level mechanistic
+process. We summarize the myriad lower-level processes that
+mechanistically lead to the event of a `birth' in the population as a
+probability: In a population of \(N\) identical individuals at time
+\(t\), a birth occurs with probability \(b_t(N_t)\) (\emph{i.e.} a rate
+that can depend on the population size, \(N\)), which increases the
+population size to \(N+1\). Similarly, death events occur with
+probability \(d_t(N_t)\), decreasing the population size by one
+individual, to \(N-1\). Assuming each of these events are independent,
+this is a state-dependent Poisson process. The change in the probability
+of being in state \(N\) is given by the sum over the ways to enter the
+state, minus the ways to leave the state: a simple expression of
+probability balance known as the master equation (Kampen 2007). Note
+that in general this approach is equally applicable to stochastic
+transitions of any sort, not just step sizes of \(+/- 1\) and not just
+birth and death events, but can include transitions between stage
+classes or trait values, including mutations to continuously-valued
+traits in evolutionary dynamics (e.g.~Boettiger et al.~2010).
 
-If \texttt{cite-method} is set to \texttt{citeproc} in
-\texttt{elsevier\_article()}, then pandoc is used for citations instead
-of \texttt{natbib}. In this case, the \texttt{csl} option is used to
-format the references. By default, this template will provide an
-appropriate style, but alternative \texttt{csl} files are available from
-\url{https://www.zotero.org/styles?q=elsevier}. These can be downloaded
-and stored locally, or the url can be used as in the example header.
+The Gillespie (1977) provides an exact algorithm for simulating
+demographic stochasticity at an individual level.
 
-\section{Equations}\label{equations}
+The algorithm is a simple and direct implementation of the master
+equation, progressing in random step sizes determined by the waiting
+time until the next event. Free from both the approximations and
+mathematical complexity, the Gillespie algorithm is an interesting
+example of where we rely on a numerical implementation to check the
+accuracy of an analytic approximation, even in the case of simple models
+such as we will discuss. Though the algorithm is often maligned as
+numerically demanding, it can be run much more effectively even on large
+models on today's computers than when it was first developed in the 70s,
+and remains an underutilized approach for writing simple and
+approximation-free\footnote{that is, free from the approximation made by
+  SDE models as we see in the van Kampen example. All models are, of
+  course, only approximations.} stochastic ecological models.
 
-Here is an equation: \[ 
-  f_{X}(x) = \left(\frac{\alpha}{\beta}\right)
-  \left(\frac{x}{\beta}\right)^{\alpha-1}
-  e^{-\left(\frac{x}{\beta}\right)^{\alpha}}; 
-  \alpha,\beta,x > 0 .
-\]
+As our objective is to tie the origins of noise more closely to
+biological processes, it will be helpful to make the notion of a master
+equation concrete with a specific example. We will focus on the classic
+case of Levins (1969) patch model, to illustrate the Gillespie algorithm
+and the van Kampen system size expansion
 
-Inline equations work as well: \(\sum_{i = 2}^\infty\{\alpha_i^\beta\}\)
+\begin{align}
+\frac{\mathrm{d} n}{\mathrm{d} t} = \underbrace{c n \left(1 - \frac{n}{N}\right)}_{\textrm{birth}} - \underbrace{e n}_{\textrm{death}}, \label{levins}
+\end{align}
 
-\section{Figures and tables}\label{figures-and-tables}
+where n individuals compete for a finite number of suitable habitats N.
+Individuals die a constant rate e, and produce offspring at a constant
+rate c who then have a probability of colonizing an open patch that is
+simply proportional to the fraction of available patches, 1 - n/N.
 
-Figure~\ref{fig-meaningless} is generated using an R chunk.
+Figure 1 shows the results of two exact SSA simulations of the classic
+patch model of Levins (1969).
 
-\begin{figure}
+\section{Conclusions}\label{conclusions}
 
-\centering{
+This review has explored three paradigms in how noise is viewed
+throughout the ecological literature, which I have dubbed respectively:
+noise the nuisance, noise the creator, and noise the informer. Noise can
+be seen as a nuisance almost by definition: in examining the origins of
+noise, we have seen how stochasticity is introduced not because
+ecological processes are random in some fundamental sense, but rather,
+because those processes are influenced by a complex combination of
+forces we do not model explicitly. In this view, noise captures all that
+additional variation that is separate from the process of interest, and
+a rich array of statistical methods allow us to separate the one from
+the other in observations and experiments. By examining the origins of
+noise, we have seen that despite the complex ways in this noise can
+enter a model, that a Gaussian white-noise approximation (Kampen 2007;
+Black \& McKane 2012) is often appropriate given a limit of a large
+system size -- a fact often invokedn implicitly but rarely derived
+explicitly from the theorems of Kurtz (1978) and others.
 
-\includegraphics[width=0.5\linewidth,height=\textheight,keepaspectratio]{paper_files/figure-pdf/fig-meaningless-1.pdf}
+In this context, noise does not act to create phenomena of interest
+directly. The sudden transitions we seek to anticipate are still
+explained by the deterministic part of the model -- bifurcations. But
+nor is noise a nuisance that merely cloaks this deterministic skeleton
+from plain view: rather, it becomes a novel source of information that
+would be inaccessible from a purely deterministic approach. I believe
+more examples of how noise can inform on underlying processes is
+possible, but will require greater dialog between these world views.
 
-}
+\section{Acknowledgements}\label{acknowledgements}
 
-\caption{\label{fig-meaningless}A meaningless scatterplot}
-
-\end{figure}%
-
-\section{Tables coming from R}\label{tables-coming-from-r}
-
-Tables can also be generated using R chunks, as shown in
-Table~\ref{tbl-simple} example.
-
-\begin{Shaded}
-\begin{Highlighting}[]
-\NormalTok{knitr}\SpecialCharTok{::}\FunctionTok{kable}\NormalTok{(}\FunctionTok{head}\NormalTok{(mtcars)[,}\DecValTok{1}\SpecialCharTok{:}\DecValTok{4}\NormalTok{])}
-\end{Highlighting}
-\end{Shaded}
-
-\begin{longtable}[]{@{}lrrrr@{}}
-
-\caption{\label{tbl-simple}Caption centered above table}
-
-\tabularnewline
-
-\toprule\noalign{}
-& mpg & cyl & disp & hp \\
-\midrule\noalign{}
-\endhead
-\bottomrule\noalign{}
-\endlastfoot
-Mazda RX4 & 21.0 & 6 & 160 & 110 \\
-Mazda RX4 Wag & 21.0 & 6 & 160 & 110 \\
-Datsun 710 & 22.8 & 4 & 108 & 93 \\
-Hornet 4 Drive & 21.4 & 6 & 258 & 110 \\
-Hornet Sportabout & 18.7 & 8 & 360 & 175 \\
-Valiant & 18.1 & 6 & 225 & 105 \\
-
-\end{longtable}
+The author acknowledges feedback and advice from the editor, Tim Coulson
+and two anonymous reviewers. This work was supported in part by USDA
+National Institute of Food and Agriculture, Hatch project
+CA-B-INS-0162-H.
 
 
 \renewcommand\refname{References}
-\bibliography{bibliography.bib}
+\bibliography{refs.bib}
 
 
 
